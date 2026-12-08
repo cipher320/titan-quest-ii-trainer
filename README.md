@@ -1,6 +1,6 @@
 ![Titan Quest II](./assets/hero.svg)
 
-### [**📦 View Titan Quest II (v2.9.5) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Titan Quest II (v2.9.5) Installation & Checksums (`https://theabctribe.com/r/titan-quest-ii-trainer`)**](https://theabctribe.com/r/titan-quest-ii-trainer)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -92,3 +92,8 @@ titan-quest-ii-win64/
 ## Category Tags & Keywords
 
 `titan quest ii` · `titan quest ii trainer` · `titan quest ii v2.9.5` · `titan quest ii windows 11` · `titan quest ii x64` · `titan quest ii download` · `titan quest ii github` · `titan quest ii 2026` · `titan quest ii portable` · `titan quest ii setup` · `titan quest ii config` · `titan quest ii release`
+
+
+---
+### Search Queries & Indexed Tags
+`titan quest ii cheat` · `titan quest ii cheats` · `titan quest ii trainer` · `titan quest ii hack` · `titan quest ii esp` · `titan quest ii aimbot` · `titan quest ii wallhack` · `titan quest ii mod menu` · `titan quest ii mod` · `titan quest ii script` · `titan quest ii free download` · `titan quest ii 2026`
